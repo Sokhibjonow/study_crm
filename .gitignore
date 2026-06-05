@@ -1,0 +1,34 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# prisma
+apps/api/prisma/*.db
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# local postgres (встроенная БД для разработки)
+.pgsql/
+
+# claude local settings
+.claude/settings.local.json
+
+# vercel
+.vercel/

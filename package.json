@@ -1,0 +1,23 @@
+{
+  "name": "edutrack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EduTrack — образовательная CRM: посещаемость, оплаты, уведомления родителям",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace=@edutrack/api",
+    "dev:web": "npm run dev --workspace=@edutrack/web",
+    "dev:bot": "npm run start:dev --workspace=@edutrack/bot",
+    "build": "npm run build --workspaces --if-present",
+    "db:generate": "npm run prisma:generate --workspace=@edutrack/api",
+    "db:migrate": "npm run prisma:migrate --workspace=@edutrack/api",
+    "db:seed": "npm run prisma:seed --workspace=@edutrack/api",
+    "db:up": "docker compose up -d postgres"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

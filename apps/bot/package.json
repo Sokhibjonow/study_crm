@@ -1,0 +1,19 @@
+{
+  "name": "@edutrack/bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "start:dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
